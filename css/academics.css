@@ -1,0 +1,440 @@
+/* =====================================================================
+   GPC SATNA — ACADEMICS PAGE STYLES (academics.css)
+   ===================================================================== */
+
+/* ── Affiliation Banner ─────────────────────────────────────────────── */
+.affiliation-section { background: var(--bg-off-white); }
+
+.affiliation-banner {
+  background: var(--bg-white);
+  border-radius: var(--radius-lg);
+  padding: 40px 48px;
+  border: 1px solid var(--border-subtle);
+  border-left: 5px solid;
+  border-image: var(--gradient) 1;
+  box-shadow: var(--shadow-card);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 32px;
+  align-items: center;
+}
+
+.affil-item { text-align: center; }
+
+.affil-label {
+  font-family: var(--font-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.affil-value {
+  font-family: var(--font-heading);
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.affil-divider {
+  width: 1px;
+  height: 60px;
+  background: var(--border-subtle);
+  margin: 0 auto;
+}
+
+/* ── Programs Section ───────────────────────────────────────────────── */
+.programs-detail-section { background: var(--bg-white); }
+
+.program-detail-card {
+  background: var(--bg-off-white);
+  border-radius: var(--radius-lg);
+  padding: 48px;
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 32px;
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition);
+}
+
+.program-detail-card:hover {
+  box-shadow: var(--shadow-hover);
+}
+
+.program-detail-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--gradient);
+}
+
+.program-detail-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.program-detail-title {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+}
+
+.program-est {
+  font-family: var(--font-accent);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.unique-badge {
+  background: var(--gradient);
+  color: #fff;
+  font-family: var(--font-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 8px 18px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+  box-shadow: 0 4px 12px rgba(255,112,67,0.3);
+}
+
+.program-detail-body {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 40px;
+}
+
+.program-detail-desc {
+  font-size: 0.97rem;
+  color: var(--text-secondary);
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.program-highlights h4,
+.program-info h4 {
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin-bottom: 14px;
+  font-family: var(--font-accent);
+}
+
+.highlight-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  padding: 8px 0;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.highlight-list li:last-child { border-bottom: none; }
+
+.highlight-list li::before {
+  content: '✦';
+  color: var(--orange);
+  font-size: 0.65rem;
+  margin-top: 5px;
+  flex-shrink: 0;
+}
+
+.info-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--orange);
+  background: rgba(255,112,67,0.07);
+  border: 1px solid rgba(255,112,67,0.18);
+  padding: 6px 14px;
+  border-radius: var(--radius-pill);
+  margin: 4px 4px 4px 0;
+}
+
+/* ── Evaluation System ──────────────────────────────────────────────── */
+.evaluation-section { background: var(--bg-off-white); }
+
+.eval-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.eval-table-wrap {
+  background: var(--bg-white);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+}
+
+.eval-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.eval-table thead { background: var(--gradient); }
+
+.eval-table thead th {
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 16px 20px;
+  text-align: left;
+}
+
+.eval-table tbody tr {
+  border-bottom: 1px solid var(--border-subtle);
+  transition: var(--transition);
+}
+
+.eval-table tbody tr:last-child { border-bottom: none; }
+.eval-table tbody tr:hover { background: var(--bg-off-white); }
+
+.eval-table td {
+  padding: 14px 20px;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+}
+
+.eval-table td:first-child {
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.eval-bars { }
+
+.eval-bar-item {
+  margin-bottom: 20px;
+}
+
+.eval-bar-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.eval-bar-label {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  font-family: var(--font-heading);
+}
+
+.eval-bar-value {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--orange);
+  font-family: var(--font-accent);
+}
+
+.eval-bar-track {
+  height: 8px;
+  background: var(--border-subtle);
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.eval-bar-fill {
+  height: 100%;
+  border-radius: 4px;
+  background: var(--gradient);
+  transform-origin: left;
+  transform: scaleX(0);
+  transition: transform 1.2s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+.eval-bar-fill.animated { transform: scaleX(1); }
+
+/* ── Academic Calendar ──────────────────────────────────────────────── */
+.calendar-section { background: var(--bg-white); }
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.calendar-card {
+  background: var(--bg-off-white);
+  border-radius: var(--radius-md);
+  padding: 32px;
+  border: 1px solid var(--border-subtle);
+  transition: var(--transition);
+}
+
+.calendar-card:hover {
+  background: var(--bg-white);
+  box-shadow: var(--shadow-hover);
+}
+
+.calendar-icon {
+  font-size: 2rem;
+  margin-bottom: 16px;
+}
+
+.calendar-card h3 {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 10px;
+}
+
+.calendar-card p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+/* ── Facilities ─────────────────────────────────────────────────────── */
+.facilities-section { background: var(--bg-off-white); }
+
+.facilities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.facility-card {
+  background: var(--bg-white);
+  border-radius: var(--radius-md);
+  padding: 28px 20px;
+  text-align: center;
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  transition: var(--transition);
+}
+
+.facility-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--shadow-hover);
+  border-color: var(--pink-dark);
+}
+
+.facility-icon {
+  width: 56px;
+  height: 56px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(255,182,193,0.2), rgba(255,112,67,0.1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin: 0 auto 16px;
+}
+
+.facility-card h4 {
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 8px;
+}
+
+.facility-card p {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* ── Admission Pathways ─────────────────────────────────────────────── */
+.admission-section { background: var(--bg-white); }
+
+.admission-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.admission-card {
+  background: var(--bg-off-white);
+  border-radius: var(--radius-md);
+  padding: 40px;
+  border: 1px solid var(--border-subtle);
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.admission-card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0;
+  height: 4px;
+  background: var(--gradient);
+}
+
+.admission-card:hover {
+  background: var(--bg-white);
+  box-shadow: var(--shadow-hover);
+  transform: translateY(-4px);
+}
+
+.admission-label {
+  font-family: var(--font-accent);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--orange);
+  margin-bottom: 12px;
+}
+
+.admission-card h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--text-primary);
+  margin-bottom: 16px;
+}
+
+.admission-card p {
+  font-size: 0.93rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ── Responsive ─────────────────────────────────────────────────────── */
+@media (max-width: 1200px) {
+  .affiliation-banner { grid-template-columns: repeat(2, 1fr); }
+  .affil-divider { display: none; }
+  .facilities-grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 992px) {
+  .program-detail-body { grid-template-columns: 1fr; gap: 24px; }
+  .eval-grid { grid-template-columns: 1fr; }
+  .calendar-grid { grid-template-columns: 1fr; }
+  .facilities-grid { grid-template-columns: repeat(2, 1fr); }
+  .admission-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 768px) {
+  .affiliation-banner { grid-template-columns: 1fr; gap: 24px; padding: 32px; text-align: center; }
+  .program-detail-card { padding: 32px 24px; }
+  .program-detail-header { flex-direction: column; }
+  .facilities-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 576px) {
+  .facilities-grid { grid-template-columns: 1fr; }
+}
