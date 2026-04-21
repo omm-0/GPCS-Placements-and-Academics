@@ -32,7 +32,7 @@
   font-weight: 800;
   color: #fff;
   flex-shrink: 0;
-  box-shadow: 0 8px 24px rgba(255,112,67,0.3);
+  box-shadow: 0 8px 24px rgba(99,85,62,0.3);
 }
 
 .tpo-role {
@@ -201,8 +201,8 @@
   font-size: 0.78rem;
   font-weight: 600;
   color: var(--orange);
-  background: rgba(255,112,67,0.08);
-  border: 1px solid rgba(255,112,67,0.2);
+  background: rgba(99,85,62,0.08);
+  border: 1px solid rgba(99,85,62,0.2);
   padding: 4px 12px;
   border-radius: var(--radius-pill);
 }
@@ -276,8 +276,8 @@
   font-size: 0.75rem;
   font-weight: 600;
   color: var(--orange);
-  background: rgba(255,112,67,0.08);
-  border: 1px solid rgba(255,112,67,0.15);
+  background: rgba(99,85,62,0.08);
+  border: 1px solid rgba(99,85,62,0.15);
   padding: 3px 10px;
   border-radius: var(--radius-pill);
   display: inline-block;

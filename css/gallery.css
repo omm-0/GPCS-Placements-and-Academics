@@ -42,7 +42,7 @@
   background: var(--gradient);
   color: #fff;
   border-color: transparent;
-  box-shadow: 0 4px 14px rgba(255,112,67,0.25);
+  box-shadow: 0 4px 14px rgba(99,85,62,0.25);
 }
 
 /* ── Gallery Grid ───────────────────────────────────────────────────── */
@@ -97,23 +97,23 @@
 
 /* Different gradient palettes per category */
 .gallery-placeholder.cat-campus {
-  background: linear-gradient(135deg, #FFB6C1 0%, #FF7043 100%);
+  background: linear-gradient(135deg, #998C73 0%, #63553E 100%);
 }
 
 .gallery-placeholder.cat-labs {
-  background: linear-gradient(135deg, #FF91A4 0%, #FFB347 100%);
+  background: linear-gradient(135deg, #7A6B52 0%, #B5A98A 100%);
 }
 
 .gallery-placeholder.cat-workshops {
-  background: linear-gradient(135deg, #FF7043 0%, #FFD700 100%);
+  background: linear-gradient(135deg, #63553E 0%, #C8B89A 100%);
 }
 
 .gallery-placeholder.cat-events {
-  background: linear-gradient(135deg, #FFB6C1 0%, #DA70D6 100%);
+  background: linear-gradient(135deg, #998C73 0%, #7A9A8C 100%);
 }
 
 .gallery-placeholder.cat-placements {
-  background: linear-gradient(135deg, #FF6B6B 0%, #FFB6C1 100%);
+  background: linear-gradient(135deg, #7A6B52 0%, #998C73 100%);
 }
 
 .gallery-placeholder-icon {
@@ -184,8 +184,8 @@
   font-size: 0.72rem;
   font-weight: 700;
   color: var(--orange);
-  background: rgba(255,112,67,0.08);
-  border: 1px solid rgba(255,112,67,0.18);
+  background: rgba(99,85,62,0.08);
+  border: 1px solid rgba(99,85,62,0.18);
   padding: 2px 10px;
   border-radius: var(--radius-pill);
 }
@@ -272,7 +272,7 @@
 .lightbox-close:hover,
 .lightbox-prev:hover,
 .lightbox-next:hover {
-  background: rgba(255,112,67,0.4);
+  background: rgba(99,85,62,0.4);
   border-color: var(--orange);
 }
 

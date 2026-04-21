@@ -105,7 +105,7 @@
   padding: 8px 18px;
   border-radius: var(--radius-pill);
   white-space: nowrap;
-  box-shadow: 0 4px 12px rgba(255,112,67,0.3);
+  box-shadow: 0 4px 12px rgba(99,85,62,0.3);
 }
 
 .program-detail-body {
@@ -160,8 +160,8 @@
   font-size: 0.82rem;
   font-weight: 600;
   color: var(--orange);
-  background: rgba(255,112,67,0.07);
-  border: 1px solid rgba(255,112,67,0.18);
+  background: rgba(99,85,62,0.07);
+  border: 1px solid rgba(99,85,62,0.18);
   padding: 6px 14px;
   border-radius: var(--radius-pill);
   margin: 4px 4px 4px 0;
@@ -336,7 +336,7 @@
   width: 56px;
   height: 56px;
   border-radius: 14px;
-  background: linear-gradient(135deg, rgba(255,182,193,0.2), rgba(255,112,67,0.1));
+  background: linear-gradient(135deg, rgba(153,140,115,0.2), rgba(99,85,62,0.1));
   display: flex;
   align-items: center;
   justify-content: center;

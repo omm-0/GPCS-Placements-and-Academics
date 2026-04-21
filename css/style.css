@@ -8,21 +8,21 @@
 
 /* ── CSS Custom Properties ─────────────────────────────────────────── */
 :root {
-  --pink:            #FFB6C1;
-  --pink-dark:       #FF91A4;
-  --orange:          #FF7043;
-  --orange-light:    #FF8A65;
-  --gradient:        linear-gradient(135deg, #FFB6C1, #FF7043);
-  --gradient-hover:  linear-gradient(135deg, #FF91A4, #e8602f);
+  --pink:            #998C73;
+  --pink-dark:       #7A6B52;
+  --orange:          #63553E;
+  --orange-light:    #7A6B52;
+  --gradient:        linear-gradient(135deg, #998C73, #63553E);
+  --gradient-hover:  linear-gradient(135deg, #7A6B52, #4D4230);
   --bg-white:        #FFFFFF;
-  --bg-off-white:    #FFF5F5;
-  --bg-cream:        #FFF8F0;
+  --bg-off-white:    #EFF6F3;
+  --bg-cream:        #E8F1EE;
   --text-primary:    #2D2D2D;
   --text-secondary:  #555555;
   --text-muted:      #888888;
-  --border-subtle:   #FFE0E6;
-  --shadow-card:     0 4px 20px rgba(255, 112, 67, 0.08);
-  --shadow-hover:    0 8px 32px rgba(255, 112, 67, 0.15);
+  --border-subtle:   #D4CFC4;
+  --shadow-card:     0 4px 20px rgba(99, 85, 62, 0.08);
+  --shadow-hover:    0 8px 32px rgba(99, 85, 62, 0.15);
   --shadow-nav:      0 2px 20px rgba(0, 0, 0, 0.08);
   --radius-sm:       8px;
   --radius-md:       12px;
@@ -113,8 +113,8 @@ ul { list-style: none; }
   letter-spacing: 0.1em;
   text-transform: uppercase;
   color: var(--orange);
-  background: rgba(255, 112, 67, 0.08);
-  border: 1px solid rgba(255, 112, 67, 0.2);
+  background: rgba(99, 85, 62, 0.08);
+  border: 1px solid rgba(99, 85, 62, 0.2);
   padding: 6px 16px;
   border-radius: var(--radius-pill);
   margin-bottom: 16px;
@@ -181,13 +181,13 @@ ul { list-style: none; }
 .btn-primary {
   background: var(--gradient);
   color: #fff;
-  box-shadow: 0 4px 16px rgba(255, 112, 67, 0.3);
+  box-shadow: 0 4px 16px rgba(99, 85, 62, 0.3);
 }
 
 .btn-primary:hover {
   background: var(--gradient-hover);
   transform: translateY(-2px);
-  box-shadow: 0 8px 24px rgba(255, 112, 67, 0.4);
+  box-shadow: 0 8px 24px rgba(99, 85, 62, 0.4);
   color: #fff;
 }
 
@@ -520,7 +520,7 @@ ul { list-style: none; }
   width: 32px;
   height: 32px;
   border-radius: 8px;
-  background: rgba(255, 182, 193, 0.12);
+  background: rgba(153, 140, 115, 0.12);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -558,7 +558,7 @@ ul { list-style: none; }
 /* ── Page Hero Banner (Small — for inner pages) ─────────────────────── */
 .page-hero {
   padding: 140px 0 80px;
-  background: linear-gradient(135deg, rgba(255,182,193,0.9), rgba(255,112,67,0.9)),
+  background: linear-gradient(135deg, rgba(153,140,115,0.9), rgba(99,85,62,0.9)),
               repeating-linear-gradient(
                 45deg,
                 rgba(255,255,255,0.03) 0px,
