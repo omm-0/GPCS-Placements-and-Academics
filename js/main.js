@@ -110,4 +110,14 @@
     });
   }
 
+  /* ── Lazy image fade-in & broken-image hide ──────────────────────── */
+  document.querySelectorAll('img[loading="lazy"]').forEach(function (img) {
+    if (img.complete && img.naturalWidth > 0) {
+      img.classList.add('loaded');
+    } else {
+      img.addEventListener('load', function () { img.classList.add('loaded'); });
+      img.addEventListener('error', function () { img.style.display = 'none'; });
+    }
+  });
+
 })();

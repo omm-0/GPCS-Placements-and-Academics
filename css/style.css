@@ -14,6 +14,10 @@
   --orange-light:    #7A6B52;
   --gradient:        linear-gradient(135deg, #998C73, #63553E);
   --gradient-hover:  linear-gradient(135deg, #7A6B52, #4D4230);
+  --gradient-hero:   linear-gradient(135deg, rgba(153,140,115,0.85) 0%, rgba(99,85,62,0.85) 100%);
+  --pink-light:      #B8AC93;
+  --pink-pale:       #E6DFD0;
+  --orange-pale:     #C9BFA8;
   --bg-white:        #FFFFFF;
   --bg-off-white:    #EFF6F3;
   --bg-cream:        #E8F1EE;
@@ -83,7 +87,23 @@ a {
   transition: var(--transition);
 }
 
-img { max-width: 100%; display: block; }
+/* ── Image Utilities ───────────────────────────────────────────────── */
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  background: linear-gradient(135deg, var(--pink-pale), var(--orange-pale));
+}
+
+/* Lazy-loading fade-in (paired with main.js loaded-class handler) */
+img[loading="lazy"] {
+  opacity: 0;
+  transition: opacity 0.5s ease;
+}
+
+img[loading="lazy"].loaded {
+  opacity: 1;
+}
 
 ul { list-style: none; }
 

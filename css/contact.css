@@ -2,6 +2,12 @@
    GPC SATNA — CONTACT PAGE STYLES (contact.css)
    ===================================================================== */
 
+/* ── Page Hero (image background) ───────────────────────────────────── */
+.page-hero {
+  background: var(--gradient-hero), url('../assets/hero/contact-hero.jpg') center/cover no-repeat;
+  background-color: #63553E;
+}
+
 /* ── Contact Info Cards ─────────────────────────────────────────────── */
 .contact-info-section { background: var(--bg-off-white); }
 

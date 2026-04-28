@@ -73,15 +73,13 @@
       const item     = items[index];
       const title    = item.getAttribute('data-title') || 'GPC Satna';
       const category = item.getAttribute('data-category') || '';
-      const gradient = item.querySelector('.gallery-placeholder');
-      const icon     = item.querySelector('.gallery-placeholder-icon');
+      const imgSrc   = item.querySelector('img')?.src || '';
 
-      /* Clone gradient box into lightbox */
-      if (lbImage && gradient) {
-        lbImage.style.background = window.getComputedStyle(gradient).background;
-      }
-      if (lbImage && icon) {
-        lbImage.innerHTML = '<span style="font-size:5rem;opacity:0.5">' + icon.textContent + '</span>';
+      if (lbImage) {
+        lbImage.style.background = '';
+        lbImage.innerHTML = imgSrc
+          ? '<img src="' + imgSrc + '" alt="' + title.replace(/"/g, '&quot;') + '" />'
+          : '';
       }
 
       if (lbTitle) lbTitle.textContent = title;

@@ -2,6 +2,12 @@
    GPC SATNA — PLACEMENTS PAGE STYLES (placements.css)
    ===================================================================== */
 
+/* ── Page Hero (image background) ───────────────────────────────────── */
+.page-hero {
+  background: var(--gradient-hero), url('../assets/hero/placements-hero.jpg') center/cover no-repeat;
+  background-color: #63553E;
+}
+
 /* ── TPO Section ────────────────────────────────────────────────────── */
 .tpo-section { background: var(--bg-off-white); }
 
@@ -32,7 +38,15 @@
   font-weight: 800;
   color: #fff;
   flex-shrink: 0;
+  overflow: hidden;
   box-shadow: 0 8px 24px rgba(99,85,62,0.3);
+}
+
+.tpo-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: transparent;
 }
 
 .tpo-role {

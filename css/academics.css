@@ -2,6 +2,32 @@
    GPC SATNA — ACADEMICS PAGE STYLES (academics.css)
    ===================================================================== */
 
+/* ── Page Hero (image background) ───────────────────────────────────── */
+.page-hero {
+  background: var(--gradient-hero), url('../assets/hero/academics-hero.jpg') center/cover no-repeat;
+  background-color: #63553E;
+}
+
+/* ── Program Card Image (full-bleed top) ────────────────────────────── */
+.program-detail-card .program-card-img {
+  width: calc(100% + 96px);
+  height: 240px;
+  margin: -48px -48px 28px -48px;
+  overflow: hidden;
+  border-radius: var(--radius-lg) var(--radius-lg) 0 0;
+}
+
+.program-detail-card .program-card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.program-detail-card:hover .program-card-img img {
+  transform: scale(1.06);
+}
+
 /* ── Affiliation Banner ─────────────────────────────────────────────── */
 .affiliation-section { background: var(--bg-off-white); }
 

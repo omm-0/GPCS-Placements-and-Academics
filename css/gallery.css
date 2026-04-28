@@ -2,6 +2,12 @@
    GPC SATNA — GALLERY PAGE STYLES (gallery.css)
    ===================================================================== */
 
+/* ── Page Hero (image background) ───────────────────────────────────── */
+.page-hero {
+  background: var(--gradient-hero), url('../assets/hero/gallery-hero.jpg') center/cover no-repeat;
+  background-color: #63553E;
+}
+
 /* ── Filter Bar ─────────────────────────────────────────────────────── */
 .gallery-filter-section {
   background: var(--bg-off-white);
@@ -80,45 +86,16 @@
   transform: scale(1);
 }
 
-/* Gradient Placeholder */
-.gallery-placeholder {
+/* Gallery Image */
+.gallery-item img {
   width: 100%;
   aspect-ratio: 4/3;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  position: relative;
-  transition: transform 0.4s ease;
+  object-fit: cover;
+  transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
 }
 
-.gallery-item:hover .gallery-placeholder {
-  transform: scale(1.05);
-}
-
-/* Different gradient palettes per category */
-.gallery-placeholder.cat-campus {
-  background: linear-gradient(135deg, #998C73 0%, #63553E 100%);
-}
-
-.gallery-placeholder.cat-labs {
-  background: linear-gradient(135deg, #7A6B52 0%, #B5A98A 100%);
-}
-
-.gallery-placeholder.cat-workshops {
-  background: linear-gradient(135deg, #63553E 0%, #C8B89A 100%);
-}
-
-.gallery-placeholder.cat-events {
-  background: linear-gradient(135deg, #998C73 0%, #7A9A8C 100%);
-}
-
-.gallery-placeholder.cat-placements {
-  background: linear-gradient(135deg, #7A6B52 0%, #998C73 100%);
-}
-
-.gallery-placeholder-icon {
-  font-size: 3rem;
-  opacity: 0.5;
+.gallery-item:hover img {
+  transform: scale(1.08);
 }
 
 /* Overlay */
@@ -216,11 +193,20 @@
 
 .lightbox-image {
   width: 100%;
-  aspect-ratio: 4/3;
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 4rem;
+  background: #000;
+}
+
+.lightbox-image img {
+  max-width: 100%;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  background: transparent;
 }
 
 .lightbox-caption {

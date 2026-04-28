@@ -2,6 +2,32 @@
    GPC SATNA — FACULTY PAGE STYLES (faculty.css)
    ===================================================================== */
 
+/* ── Page Hero (image background) ───────────────────────────────────── */
+.page-hero {
+  background: var(--gradient-hero), url('../assets/hero/faculty-hero.jpg') center/cover no-repeat;
+  background-color: #63553E;
+}
+
+/* ── Avatar image fill (any <img> inside an avatar circle) ──────────── */
+.principal-avatar,
+.tpo-featured-avatar,
+.key-faculty-avatar,
+.faculty-card-avatar {
+  overflow: hidden;
+  font-size: 0;
+  padding: 0;
+}
+
+.principal-avatar img,
+.tpo-featured-avatar img,
+.key-faculty-avatar img,
+.faculty-card-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: transparent;
+}
+
 /* ── Principal Section ──────────────────────────────────────────────── */
 .principal-section { background: var(--bg-off-white); }
 
